@@ -1,5 +1,5 @@
 # 📊 Paper Trading Report
-Generated at: 2026-12-22 21:24:32
+Generated at: 2026-12-23 01:30:37
 
 ## 15m_intraday_ewm
 | Total Orders | Open Orders | Closed Orders | Total P&L (₹) | Win Rate |
